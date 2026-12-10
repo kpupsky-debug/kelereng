@@ -1,0 +1,18 @@
+PEMBARUAN CAT CBT KPU PASANGKAYU v6.2 NEON RED
+
+Pembaruan:
+1. Menambahkan pilihan Tingkatan pada popup Tambah/Edit Peserta. Pilihan diambil dari master Nama Tingkatan pada menu Pengaturan > Tingkatan & Wilayah Kerja.
+2. Menyimpan Tingkatan peserta secara terpisah pada kolom students.GradeLevel. Database lama akan menambahkan kolom ini otomatis ketika dashboard atau penyimpanan peserta diakses.
+3. Mengubah label menu Pengaturan KPU menjadi Pengaturan.
+4. Memindahkan keterangan "Token tidak aktif (peserta seleksi langsung masuk ujian tanpa token)" ke bawah tombol Aktifkan/Nonaktifkan Token.
+5. Menambahkan kolom Nilai pada hasil Cetak Hasil Seleksi dengan mengambil nilai FinalGrade.
+6. Mengubah susunan identitas tampilan dari "Tahun - Tahapan" menjadi "Tahapan - Tahun" (contoh: "Pemilu - 2026").
+
+Instalasi:
+- Backup folder aplikasi dan database terlebih dahulu.
+- Ekstrak paket v6.2, lalu salin/ganti file aplikasi sesuai instalasi XAMPP sebelumnya.
+- Gunakan database lama. Kolom students.GradeLevel ditambahkan otomatis oleh aplikasi; tidak perlu menghapus atau membuat ulang database.
+
+Catatan:
+- Dropdown Tingkatan membutuhkan data master Tingkatan yang sudah dibuat pada menu Pengaturan > Tingkatan & Wilayah Kerja.
+- Pengujian sintaks dilakukan pada PHP dan JavaScript. Pengujian integrasi langsung dengan XAMPP/MySQL/browser belum dilakukan.

@@ -1,0 +1,27 @@
+PEMBARUAN CAT CBT KPU PASANGKAYU v6.0 NEONRED
+
+Basis: CAT_CBT_KPU_Pasangkayu_v5.9_NeonRed
+
+PERUBAHAN v6.0
+1. Menu Pengaturan KPU diurutkan ulang: Identitas Instansi KPU, Tingkatan & Wilayah Kerja, Admin & Panitia, Hak Akses Operator.
+2. Halaman Tingkatan & Wilayah Kerja ditampilkan berdampingan pada layar lebar dan bertumpuk pada perangkat kecil.
+3. Daftar Tingkatan menyediakan aksi Edit dan Hapus.
+4. Daftar Wilayah Kerja menyediakan aksi Edit dan Hapus.
+5. Pencarian dan sortir tidak ditampilkan pada halaman Tingkatan & Wilayah Kerja.
+6. Pilihan Tingkatan pada form Tambah Wilayah Kerja Baru menggunakan dropdown dari master Tingkatan.
+7. Dropdown Tingkatan pada popup edit/tambah Wilayah Kerja mengambil data dari master Tingkatan.
+8. Edit nama Tingkatan menyinkronkan nama tingkatan pada data Wilayah Kerja terkait.
+9. Panel Token Ujian dan Keamanan Browser CBT (Mode Exambro) dipindahkan ke Manajemen Jadwal & Konfigurasi Ujian dan disederhanakan.
+10. Monitoring Ujian difokuskan pada pemantauan peserta dan aktivitas ujian.
+
+DATABASE
+Tidak ada perubahan skema database untuk v6.0. Gunakan database v5.9 yang sudah ada.
+
+INSTALASI
+1. Backup folder aplikasi dan database.
+2. Ekstrak isi ZIP v6.0 ke folder aplikasi CAT CBT di htdocs (timpa file aplikasi lama).
+3. Jangan menghapus database yang sudah digunakan.
+4. Buka aplikasi dan uji menu Tingkatan & Wilayah Kerja, jadwal ujian, Token, serta mode Exambro.
+
+CATATAN PENGUJIAN
+Pemeriksaan sintaks PHP dan JavaScript dilakukan. Pengujian integrasi langsung dengan MySQL, XAMPP, dan browser produksi belum dilakukan.

@@ -1,0 +1,14 @@
+PEMBARUAN CAT KPU PASANGKAYU v5.9
+
+1. Login peserta menggunakan Nomor Pendaftaran sebagai identitas sekaligus password. Login admin tetap menggunakan username dan password admin.
+2. Pilihan Ganda (PG) diwajibkan memiliki tepat lima opsi A, B, C, D, dan E. Template impor Word juga diperbarui.
+3. Pemilihan soal ujian dideduplikasi berdasarkan QuestionID; urutan soal tetap dapat diacak per peserta sesuai pengaturan ujian.
+4. Aksi pada Manajemen Peserta Seleksi diubah menjadi aktif/nonaktifkan peserta. Menonaktifkan peserta juga mengakhiri sesi login yang sedang aktif.
+5. Nama menu Persiapan CAT diubah menjadi Manajemen Soal.
+6. Istilah Adhoc/Ad Hoc dinormalisasi menjadi ad hoc dan Jenjang menjadi Tingkatan.
+7. Ditambahkan submenu Pengaturan > Tingkatan & Wilayah Kerja. Tingkatan dikelola pada tabel selection_levels, sedangkan Wilayah Kerja menggunakan master classes agar langsung tersinkron dengan pilihan Wilayah Kerja Seleksi/peserta.
+
+CATATAN MIGRASI
+- Untuk instalasi lama, pastikan database user dapat menjalankan ALTER/CREATE TABLE. API akan membuat tabel selection_levels otomatis dan mengisi RegistrationNo kosong dari NIS.
+- Untuk akun peserta, password yang berlaku adalah nilai RegistrationNo. Pastikan Nomor Pendaftaran peserta telah benar sebelum ujian.
+- Login administrator tidak berubah.

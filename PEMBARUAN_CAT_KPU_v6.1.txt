@@ -1,0 +1,25 @@
+PEMBARUAN CAT CBT KPU PASANGKAYU v6.1 NEONRED
+
+Basis: CAT_CBT_KPU_Pasangkayu_v6.0_NeonRed
+
+PERUBAHAN v6.1
+1. Tombol Nonaktifkan/Aktifkan Token ditempatkan tepat di bawah status token, termasuk status AKTIF (TOKEN MANUAL).
+2. Master Wilayah Kerja tidak lagi memiliki kolom atau pilihan Tingkatan. Label input ringkas; nama kolom tabel menjadi Nama Wilayah Kerja.
+3. Master Wilayah Kerja disimpan pada tabel work_areas yang terpisah dari classes/Wilayah Kerja Seleksi. Perubahan master tidak mengubah data Wilayah Kerja Seleksi yang sudah ada.
+4. Popup Tambah/Edit Wilayah Kerja Seleksi menggunakan dropdown Tingkatan dari Master Tingkatan dan dropdown Wilayah Kerja dari Master Wilayah Kerja. Nilai yang dipilih disimpan sebagai data Wilayah Kerja Seleksi mandiri.
+5. Posisi Tahapan dan Tahun pada Identitas Instansi ditukar; pemisah identitas di sidebar menggunakan tanda hubung (-).
+6. Hasil Seleksi Peserta memiliki tombol Cetak Hasil Seleksi di samping Tampilkan Laporan. Cetakan berisi kop instansi, hari/tanggal ujian, ruangan (jika dapat dipetakan), tingkatan ad hoc, serta kolom No., No. Pendaftaran, Nama Peserta, Wilayah Kerja, dan Jenis Kelamin.
+7. Istilah Nama Peserta Seleksi pada antarmuka disederhanakan menjadi Nama Peserta.
+8. Tabel Manajemen Peserta Seleksi menampilkan kolom sesuai urutan: No. Pendaftaran, NIK, Nama Peserta, Tingkatan, Wilayah Kerja, Jenis Kelamin, Status Peserta, Aksi (kolom Password opsional tetap mengikuti kontrol Tampilkan Password).
+9. Panjang kolom GradeLevel diperluas menjadi VARCHAR(100) untuk mendukung nama tingkatan yang lebih panjang.
+
+DATABASE
+- Tabel work_areas dibuat otomatis oleh api.php saat aplikasi diakses.
+- Upgrade kolom classes.GradeLevel ke VARCHAR(100) dicoba otomatis oleh api.php.
+- Untuk instalasi baru, database.sql sudah memuat tabel work_areas dan ukuran GradeLevel terbaru.
+- Database lama tetap digunakan; jangan menghapus database. Backup sebelum pembaruan.
+
+PENGUJIAN
+- Pemeriksaan sintaks PHP dilakukan.
+- Pemeriksaan sintaks JavaScript inline dilakukan.
+- Pemeriksaan integrasi MySQL/XAMPP dan cetak melalui browser produksi belum dilakukan.

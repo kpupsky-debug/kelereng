@@ -1,0 +1,16 @@
+PEMBARUAN CAT/CBT KPU PASANGKAYU v5.8
+
+Perubahan:
+1. Tema latar login dan banner sambutan peserta menggunakan nuansa neon red.
+2. Login peserta menggunakan Nomor Pendaftaran dan Password. Password awal peserta baru/impor adalah Nomor Pendaftaran (atau password khusus jika diisi saat input peserta). Login administrator tetap menggunakan username dan password administrator.
+3. Setelah pengumpulan ujian, peserta melihat pop-up hasil/nilai (jika publikasi nilai diaktifkan) dengan tombol Selesai dan Selesai & Keluar.
+4. Bagian Riwayat Ujian yang Telah Dikerjakan di dashboard peserta dihapus.
+5. Tombol Input Pengumuman tersedia pada halaman Manajemen Jadwal & Konfigurasi Ujian. Tombol membuka form pop-up untuk judul, isi, dan status aktif pengumuman. Pengumuman aktif ditampilkan kepada peserta setelah login.
+6. Tabel Wilayah Kerja menampilkan Jenjang Adhoc sebelum Wilayah Kerja. Kolom Formasi/Keterangan Wilayah dihilangkan dari tampilan pengelolaan wilayah.
+7. Label Kode Mapel pada Data Materi Uji diubah menjadi Kode.
+
+Catatan:
+- Pengumuman disimpan di tabel settings yang sudah tersedia; tidak memerlukan tabel atau migrasi SQL baru.
+- Proyek tetap menggunakan PHP + MySQL/MariaDB dan dijalankan melalui XAMPP seperti versi sebelumnya.
+- Password awal untuk peserta yang baru ditambahkan atau diimpor menggunakan Nomor Pendaftaran, kecuali admin menetapkan password khusus saat input.
+- Untuk peserta lama, password yang sebelumnya telah ditetapkan tetap berlaku; perubahan tidak memaksa reset password akun lama.
